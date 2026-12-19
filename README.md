@@ -9,7 +9,7 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 <details>
 <summary>2015</summary>
 
-# 2015 In Rust #
+# 2015 In Rust
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
@@ -85,12 +85,13 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
 
 <details>
 <summary>2016</summary>
 
-# 2016 in javascript #
+# 2016 in javascript
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
@@ -166,12 +167,13 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
 
 <details>
 <summary>2017</summary>
 
-# 2017 in python #
+# 2017 in python
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
@@ -247,12 +249,13 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
 
 <details>
 <summary>2018</summary>
 
-# 2018 in elixir #
+# 2018 in elixir
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
@@ -328,12 +331,13 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
 
 <details>
 <summary>2019</summary>
 
-# 2019 in c# #
+# 2019 in c#
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
@@ -409,12 +413,13 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
 
 <details>
 <summary>2020</summary>
 
-# 2020 in ruby #
+# 2020 in ruby
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
@@ -496,7 +501,7 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 <details>
 <summary>2021</summary>
 
-# 2021 in php #
+# 2021 in php
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/golden_star.png)
@@ -572,12 +577,13 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
 
 <details>
 <summary>2022</summary>
 
-# 2022 in js #
+# 2022 in js
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
@@ -653,12 +659,13 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
 
 <details>
 <summary>2023</summary>
 
-# 2023 in ruby #
+# 2023 in ruby
 
 01.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 01.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
@@ -734,4 +741,9 @@ Also make sure to set your session token in .env `export AOC_SESSION=OSEMTHYING`
 
 25.1 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
 25.2 ![alt text](https://raw.githubusercontent.com/phyzical/advent-of-code/master/cross.png)
+
 </details>
+
+---
+
+[Buy me a beer](https://buymeacoffee.com/phyzical)
